@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { box-sizing: border-box; }
+
+  body {
+    font-family: 'DM Mono', monospace;
+    background: #0f0e11;
+    color: #e8e3dd;
+    overflow: hidden;
+  }
+
+  :root {
+    --ink: #0f0e11;
+    --paper: #f5f0e8;
+    --cream: #ede8df;
+    --warm-gray: #8a8278;
+    --accent: #e8543a;
+    --accent2: #3a7bd5;
+    --accent3: #2db87d;
+    --border: #2a2730;
+    --surface: #1a1820;
+    --surface2: #221f2a;
+  }
+}
+
+@layer components {
+  .tool-btn {
+    @apply flex flex-col items-center justify-center gap-1 px-3 py-2 rounded-lg
+           text-xs font-medium transition-all duration-150 cursor-pointer
+           border border-transparent select-none;
+    font-family: 'DM Mono', monospace;
+    color: #8a8278;
+    background: transparent;
+  }
+
+  .tool-btn:hover {
+    background: #221f2a;
+    color: #e8e3dd;
+    border-color: #2a2730;
+  }
+
+  .tool-btn.active {
+    background: #e8543a;
+    color: #fff;
+    border-color: #e8543a;
+    box-shadow: 0 0 16px rgba(232, 84, 58, 0.35);
+  }
+
+  .panel {
+    background: #1a1820;
+    border-right: 1px solid #2a2730;
+  }
+}
